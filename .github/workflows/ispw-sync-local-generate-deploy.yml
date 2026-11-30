@@ -1,7 +1,7 @@
 name: code-pipeline-sync-local, generate and deploy
 
 
-on: [push]
+#on: [push]
 
 jobs:
   generate:
