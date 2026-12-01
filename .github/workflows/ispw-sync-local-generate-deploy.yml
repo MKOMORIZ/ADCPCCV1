@@ -20,8 +20,8 @@ jobs:
         uses: bmc-compuware/ispw-sync-local@main
         id: sync
         with:
-          host: 'ispw-host.com'
-          port: 12345
+          host: 'cwcc.bmc.com'
+          port: 16196
           uid: ${{ secrets.TSOUSER }}
           pass: ${{ secrets.TSOPASS }}
           runtimeConfiguration: 'ICCGA'
