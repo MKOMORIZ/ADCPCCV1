@@ -34,7 +34,7 @@ MAURO *  DL 02/20/26  MAURO KOMORI  FT1 V13                            *
        01  REPORT-RECORD              PIC X(80).                        
        WORKING-STORAGE SECTION.                                         
        01  SWITCHES.                                                    
-           05  JUMP-SW                PIC X        VALUE 'N'.           
+           05  JUMP-SW                PIC X        VALUE 'N'.         
                88  JUMPING                         VALUE 'Y'.           
            05  EOF-SW                 PIC X        VALUE 'N'.           
                88  END-OF-FILE                     VALUE 'Y'.           
