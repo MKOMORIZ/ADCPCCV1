@@ -38,7 +38,7 @@ jobs:
         # The URL to send requests to.
           ces_url: "http://cwcc.bmc.com:2020"
         # The token to use when connecting to Code Pipeline through CES.
-          ces_token: 708c4193-b59a-4265-97a2-7b99fff15dc8
+          ces_token: ${{ secrets.CES_TOKEN }}
         # The ID for the instance of Code Pipeline to connect to
           srid: "CCGA"
         # The runtime configuration used when connecting to Code Pipeline
