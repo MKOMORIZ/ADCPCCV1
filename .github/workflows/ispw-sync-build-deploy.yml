@@ -5,7 +5,7 @@ on:
     branches: [ "feature1" ]
 
  workflow_dispatch:
- 
+
 jobs:
   generate:
     name: sync, build & deploy
@@ -43,8 +43,8 @@ jobs:
         with:
           ces_url: 'http://cwcc.bmc.com:2020/'
           ces_token: ${{ secrets.CES_TOKEN }}
-          srid: ${{ srid }}
-          runtime_configuration: 'CCGA'
+          srid: 'CCGA'
+          runtime_configuration: 'ICCGA'
           build_automatically: ${{ steps.sync.outputs.automaticBuildJson }}
       
       - name: build output
@@ -71,6 +71,6 @@ jobs:
         with:
           ces_url: 'http://cwcc.bmc.com:2020/'
           ces_token: ${{ secrets.CES_TOKEN }}
-          srid: ${{ srid }}
-          runtime_configuration: 'CCGA'
+          srid: 'CCGA'
+          runtime_configuration: 'ICCGA'
           deploy_automatically: ${{ steps.sync.outputs.automaticBuildJson }}
