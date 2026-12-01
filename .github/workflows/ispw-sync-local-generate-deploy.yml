@@ -25,9 +25,9 @@ jobs:
           uid: ${{ secrets.TSOUSER }}
           pass: ${{ secrets.TSOPASS }}
           runtimeConfiguration: 'ICCGA'
-          stream: 'CCV1'
+          stream: 'FTSDEMO'
           application: 'CCV1'
-          checkoutLevel: 'DEV3'
+          checkoutLevel: 'DEV1'
           gitUid: ${{ secrets.GITUID }}
           gitToken: ${{ secrets.GITHUB_TOKEN }}
           winTopazPath: ${{ env.Win_Topaz_Location }}
